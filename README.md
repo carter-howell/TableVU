@@ -1,6 +1,6 @@
 # TableVU
 
-Status: Working
+Status: Ongoing
 
 I built TableVU as a multi-restaurant online ordering platform for local businesses. Each restaurant gets its own branded website, while customers, restaurant staff, and the platform administrator work through connected ordering and management interfaces.
 

@@ -5,6 +5,7 @@ Captured November 28, 2026 for the TableVU public project showcase.
 ## Live Capture
 
 - `01-tablevu-overview.jpg`: The public TableVU business landing page at https://tablevu.web.app. Its product preview is part of the landing page, not a captured customer transaction.
+- `tablevu-home.png` and `tablevu-features.png`: Retained from earlier showcase commits. They show the public business website and were not recaptured for this walkthrough.
 
 ## Isolated Interface Captures
 
